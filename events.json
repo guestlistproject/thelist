@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "title": "NIGEL KENNEDY: Virtuoso Tour",
+  "date": "2027-06-17",
+  "end": "",
+  "time": "20:00",
+  "venue": "Античен Театър Пловдив",
+  "price": "45 EUR",
+  "url": "https://bilet.bg/bg/events/nigel-kennedy-virtuoso-tour-8467",
+  "category": "",
+  "source": "https://bilet.bg/"
+ },
+ {
+  "title": "ЖИВИ ДИНОЗАВРИ - В търсене на яйцето - Пловдив",
+  "date": "2027-04-10",
+  "end": "",
+  "time": "13:30",
+  "venue": "Спортен комплекс Сила",
+  "price": "10.88 EUR",
+  "url": "https://bilet.bg/bg/events/zhivi-dinozavri-v-tursene-na-aytseto-plovdiv-7915",
+  "category": "",
+  "source": "https://bilet.bg/"
+ },
+ {
+  "title": "Chris Norman Live - Plovdiv",
+  "date": "2027-03-23",
+  "end": "",
+  "time": "20:00",
+  "venue": "Арена  Колодрум Пловдив",
+  "price": "46.8 EUR",
+  "url": "https://bilet.bg/bg/events/chris-norman-live-plovdiv-8276",
+  "category": "",
+  "source": "https://bilet.bg/"
+ }
+]
