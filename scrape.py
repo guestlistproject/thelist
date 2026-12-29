@@ -1,4 +1,4 @@
-"""Събира събития от източниците в sources.json в data/events.json.
+"""Събира събития от източниците в sources.json в events.json.
 Типове: "jsonld" (schema.org Event в страницата и в линковете от нея), "ics" (iCal фийд)."""
 import json, re, time, datetime as dt
 from pathlib import Path
@@ -9,7 +9,7 @@ import requests
 from bs4 import BeautifulSoup
 from icalendar import Calendar
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 TZ = ZoneInfo("Europe/Sofia")
 UA = {"User-Agent": "TheListBot/1.0"}
 robots = {}
@@ -89,11 +89,11 @@ def from_ics(url):
                "venue": str(v.get("location", "")), "price": "", "url": str(v.get("url", "")), "where": ""}
 
 def main():
-    path = ROOT / "data/events.json"
+    path = ROOT / "events.json"
     old = json.loads(path.read_text(encoding="utf-8"))
     today = dt.datetime.now(TZ).date().isoformat()
     found = {}
-    for s in json.loads((ROOT / "scraper/sources.json").read_text(encoding="utf-8")):
+    for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8")):
         n = 0
         try:
             for e in {"jsonld": from_jsonld, "ics": from_ics}[s["type"]](s["url"]):

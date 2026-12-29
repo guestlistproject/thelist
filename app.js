@@ -30,7 +30,7 @@ function render(){
 async function load(){
   const get=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(u);return r});
   const [auto,manual]=await Promise.all([
-    get("data/events.json").then(r=>r.json()).catch(()=>[]),
+    get("events.json").then(r=>r.json()).catch(()=>[]),
     get(SHEET_CSV).then(r=>r.text()).then(csv).catch(()=>[])]);
   const hidden=new Set(manual.filter(e=>e.hide).map(e=>e.url));
   const own=manual.filter(e=>!e.hide&&e.title&&/^\d{4}-\d\d-\d\d$/.test(e.date));
