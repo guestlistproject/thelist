@@ -1,0 +1,4 @@
+[
+  {"type": "jsonld", "url": "https://bilet.bg/", "category": "", "city_filter": true},
+  {"type": "jsonld", "url": "https://www.visitplovdiv.com/", "category": "", "city_filter": false}
+]
