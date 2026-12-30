@@ -1,16 +1,5 @@
 [
  {
-  "title": "Коледни агенти",
-  "date": "2026-12-30",
-  "end": "",
-  "time": "10:40",
-  "venue": "Cinema City Пловдив, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/koledni-agenti-452",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
   "title": "Властелинът на пръстените: Задругата на пръстена",
   "date": "2026-12-30",
   "end": "",
@@ -33,28 +22,6 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
-  "title": "Сватба с вкус на портокал",
-  "date": "2026-12-30",
-  "end": "",
-  "time": "20:30",
-  "venue": "Кино Lucky — Дом на киното, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/svatba-s-vkus-na-portokal-441",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
-  "title": "Аз съм Роки",
-  "date": "2026-12-31",
-  "end": "",
-  "time": "15:30",
-  "venue": "Кино Lucky — Дом на киното, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/az-sam-roki-442",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
   "title": "NYE — Pacho, Pepo and friends",
   "date": "2026-12-31",
   "end": "",
@@ -62,6 +29,72 @@
   "venue": "Club CODE, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/nye-pacho-pepo-and-friends-375",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Минотавър",
+  "date": "2027-01-01",
+  "end": "",
+  "time": "16:30",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/minotavar-483",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Отечество",
+  "date": "2027-01-02",
+  "end": "",
+  "time": "16:30",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/otechestvo-484",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Минотавър",
+  "date": "2027-01-02",
+  "end": "",
+  "time": "18:15",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/minotavar-485",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Минотавър",
+  "date": "2027-01-04",
+  "end": "",
+  "time": "18:30",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/minotavar-486",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Отечество",
+  "date": "2027-01-04",
+  "end": "",
+  "time": "21:00",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/otechestvo-487",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Отечество",
+  "date": "2027-01-07",
+  "end": "",
+  "time": "16:15",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/otechestvo-488",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
