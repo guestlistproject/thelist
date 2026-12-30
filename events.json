@@ -1,27 +1,5 @@
 [
  {
-  "title": "Bts world tour 'arirang' in kaohsiung: live viewing",
-  "date": "2026-12-29",
-  "end": "",
-  "time": "13:45",
-  "venue": "Cinema City Пловдив, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/bts-world-tour-arirang-in-kaohsiung-live-viewing-392",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
-  "title": "Минотавър",
-  "date": "2026-12-29",
-  "end": "",
-  "time": "21:00",
-  "venue": "Кино Lucky — Дом на киното, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/minotavar-451",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
   "title": "Коледни агенти",
   "date": "2026-12-30",
   "end": "",
@@ -44,13 +22,13 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
-  "title": "Новогодишен концерт: Стефан Илчев и приятели",
+  "title": "Новогодишна наздравица със Стефан Илчев",
   "date": "2026-12-30",
   "end": "",
   "time": "19:00",
   "venue": "Дом на културата „Борис Христов“, Пловдив",
   "price": "",
-  "url": "https://plovdiv.events/event/novogodishen-kontsert-stefan-ilchev-i-priyateli-58",
+  "url": "https://plovdiv.events/event/novogodishna-nazdravitsa-sas-stefan-ilchev-58",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -117,6 +95,28 @@
   "venue": "Дом на културата „Борис Христов“, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/solov-klaviren-kontsert-na-nikolay-kuznetsov-326",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Лешникотрошачката - съкратена версия за деца — Чайковски",
+  "date": "2027-01-09",
+  "end": "",
+  "time": "11:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/leshnikotroshachkata-sakratena-versia-za-detsa-chaykovski-468",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Лешникотрошачката - съкратена версия за деца — Чайковски",
+  "date": "2027-01-09",
+  "end": "",
+  "time": "17:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/leshnikotroshachkata-sakratena-versia-za-detsa-chaykovski-469",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -242,6 +242,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "Дама Пика",
+  "date": "2027-01-14",
+  "end": "",
+  "time": "19:00",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/dama-pika-453",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Коприна",
   "date": "2027-01-15",
   "end": "",
@@ -249,6 +260,72 @@
   "venue": "Драматичен театър Пловдив, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/koprina-257",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Евита — Андрю Лойд Уебър и Тим Райс",
+  "date": "2027-01-15",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/evita-andryu-loyd-uebar-i-tim-rays-470",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Дядовата ръкавичка",
+  "date": "2027-01-16",
+  "end": "",
+  "time": "10:30",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/dyadovata-rakavichka-454",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Дядовата ръкавичка",
+  "date": "2027-01-16",
+  "end": "",
+  "time": "11:45",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/dyadovata-rakavichka-455",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Лепило за брада",
+  "date": "2027-01-16",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/lepilo-za-brada-471",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Принцесата и граховото зърно",
+  "date": "2027-01-17",
+  "end": "",
+  "time": "10:30",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/printsesata-i-grahovoto-zarno-456",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Принцесата и граховото зърно",
+  "date": "2027-01-17",
+  "end": "",
+  "time": "11:45",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/printsesata-i-grahovoto-zarno-457",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -330,6 +407,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "¡viva la сарсуела!",
+  "date": "2027-01-20",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/viva-la-sarsuela-472",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Българската литература накратко",
   "date": "2027-01-21",
   "end": "",
@@ -359,6 +447,17 @@
   "venue": "Драматичен театър Пловдив, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/rakomahane-v-spokan-252",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Малкият принц",
+  "date": "2027-01-21",
+  "end": "",
+  "time": "19:00",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/malkiyat-prints-458",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -396,6 +495,50 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "Вълшебната флейта — Моцарт",
+  "date": "2027-01-22",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/valshebnata-fleyta-motsart-473",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Доктор Дулитъл",
+  "date": "2027-01-23",
+  "end": "",
+  "time": "10:30",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/doktor-dulital-459",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Доктор Дулитъл",
+  "date": "2027-01-23",
+  "end": "",
+  "time": "11:45",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/doktor-dulital-460",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Първите десет",
+  "date": "2027-01-23",
+  "end": "",
+  "time": "17:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/parvite-deset-474",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Лекция № 3 за силата на словото",
   "date": "2027-01-23",
   "end": "",
@@ -403,6 +546,28 @@
   "venue": "Драматичен театър Пловдив, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/lektsia-no-3-za-silata-na-slovoto-248",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Храбрият дървар",
+  "date": "2027-01-24",
+  "end": "",
+  "time": "10:30",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/hrabriyat-darvar-461",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Храбрият дървар",
+  "date": "2027-01-24",
+  "end": "",
+  "time": "11:45",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/hrabriyat-darvar-462",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -462,6 +627,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "Хорови оперни шедьоври",
+  "date": "2027-01-26",
+  "end": "",
+  "time": "19:00",
+  "venue": "Епископска базилика на Филипопол, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/horovi-operni-shedyovri-475",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Уют",
   "date": "2027-01-27",
   "end": "",
@@ -506,6 +682,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "ПУК",
+  "date": "2027-01-28",
+  "end": "",
+  "time": "19:00",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/puk-463",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Одисей",
   "date": "2027-01-29",
   "end": "",
@@ -517,6 +704,39 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "Пепеляшка — Росини",
+  "date": "2027-01-29",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/pepelyashka-rosini-476",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Мечо Пух",
+  "date": "2027-01-30",
+  "end": "",
+  "time": "10:30",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/mecho-puh-464",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Мечо Пух",
+  "date": "2027-01-30",
+  "end": "",
+  "time": "11:45",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/mecho-puh-465",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Помощ, жена ми е луда!",
   "date": "2027-01-30",
   "end": "",
@@ -524,6 +744,28 @@
   "venue": "Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/pomosht-zhena-mi-e-luda-421",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Невидимият Тонино",
+  "date": "2027-01-31",
+  "end": "",
+  "time": "10:30",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/nevidimiyat-tonino-466",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Невидимият Тонино",
+  "date": "2027-01-31",
+  "end": "",
+  "time": "11:45",
+  "venue": "Държавен куклен театър Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/nevidimiyat-tonino-467",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -561,6 +803,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "Синът на маймуните",
+  "date": "2027-02-06",
+  "end": "",
+  "time": "17:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/sinat-na-maymunite-477",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Петата стъпка",
   "date": "2027-02-08",
   "end": "",
@@ -568,6 +821,17 @@
   "venue": "Дом на културата „Борис Христов“, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/petata-stapka-423",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Симфоничен концерт",
+  "date": "2027-02-11",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/simfonichen-kontsert-478",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -583,6 +847,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "Царицата на чардаша — Калман",
+  "date": "2027-02-13",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/tsaritsata-na-chardasha-kalman-479",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Константинос Аргирос",
   "date": "2027-02-14",
   "end": "",
@@ -590,6 +865,28 @@
   "venue": "Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/konstantinos-argiros-424",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Евита — Андрю Лойд Уебър и Тим Райс",
+  "date": "2027-02-16",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/evita-andryu-loyd-uebar-i-tim-rays-480",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Пепеляшка — Росини",
+  "date": "2027-02-19",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/pepelyashka-rosini-481",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -634,6 +931,17 @@
   "venue": "Международен панаир Пловдив, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/fudteh-2027-126",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Дон Кихот — Минкус",
+  "date": "2027-02-26",
+  "end": "",
+  "time": "19:00",
+  "venue": "Дом на културата „Борис Христов“, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/don-kihot-minkus-482",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
