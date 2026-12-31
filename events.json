@@ -1,27 +1,5 @@
 [
  {
-  "title": "Властелинът на пръстените: Задругата на пръстена",
-  "date": "2026-12-30",
-  "end": "",
-  "time": "18:30",
-  "venue": "Кино Lucky — Дом на киното, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/vlastelinat-na-prastenite-zadrugata-na-prastena-403",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
-  "title": "Новогодишна наздравица със Стефан Илчев",
-  "date": "2026-12-30",
-  "end": "",
-  "time": "19:00",
-  "venue": "Дом на културата „Борис Христов“, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/novogodishna-nazdravitsa-sas-stefan-ilchev-58",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
   "title": "NYE — Pacho, Pepo and friends",
   "date": "2026-12-31",
   "end": "",
@@ -1019,6 +997,17 @@
   "venue": "Международен панаир Пловдив, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/asia-motor-show-plovdiv-2027-404",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "Природа, Лов, Риболов 2027",
+  "date": "2027-03-31",
+  "end": "",
+  "time": "00:00",
+  "venue": "Международен панаир Пловдив, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/priroda-lov-ribolov-2027-128",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  }
