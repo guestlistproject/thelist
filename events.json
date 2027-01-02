@@ -1,16 +1,5 @@
 [
  {
-  "title": "Минотавър",
-  "date": "2027-01-01",
-  "end": "",
-  "time": "16:30",
-  "venue": "Кино Lucky — Дом на киното, Пловдив",
-  "price": "",
-  "url": "https://plovdiv.events/event/minotavar-483",
-  "category": "",
-  "source": "https://plovdiv.events/calendar.ics"
- },
- {
   "title": "Отечество",
   "date": "2027-01-02",
   "end": "",
@@ -29,6 +18,17 @@
   "venue": "Кино Lucky — Дом на киното, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/minotavar-485",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "ЧЕРНИ ПАРИ ЗА БЕЛИ НОЩИ - Киномания",
+  "date": "2027-01-03",
+  "end": "",
+  "time": "18:30",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/cherni-pari-za-beli-noshti-kinomania-490",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
@@ -55,6 +55,17 @@
   "source": "https://plovdiv.events/calendar.ics"
  },
  {
+  "title": "ЧЕРНИ ПАРИ ЗА БЕЛИ НОЩИ - Киномания",
+  "date": "2027-01-06",
+  "end": "",
+  "time": "19:00",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/cherni-pari-za-beli-noshti-kinomania-491",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
   "title": "Отечество",
   "date": "2027-01-07",
   "end": "",
@@ -73,6 +84,17 @@
   "venue": "Драматичен театър Пловдив, Пловдив",
   "price": "",
   "url": "https://plovdiv.events/event/dogodina-po-sashtoto-vreme-266",
+  "category": "",
+  "source": "https://plovdiv.events/calendar.ics"
+ },
+ {
+  "title": "ЧЕРНИ ПАРИ ЗА БЕЛИ НОЩИ - Киномания",
+  "date": "2027-01-07",
+  "end": "",
+  "time": "20:15",
+  "venue": "Кино Lucky — Дом на киното, Пловдив",
+  "price": "",
+  "url": "https://plovdiv.events/event/cherni-pari-za-beli-noshti-kinomania-492",
   "category": "",
   "source": "https://plovdiv.events/calendar.ics"
  },
